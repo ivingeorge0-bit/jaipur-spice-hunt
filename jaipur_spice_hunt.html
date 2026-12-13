@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#17251f">
+<title>Jaipur Spice Hunt | Field Guide</title>
+<style>
+:root{--bg:#f5f3ed;--ink:#17251f;--muted:#68746d;--green:#244c3b;--lime:#c7e36b;--card:#fff;--line:#e4e6dc;--orange:#e68a45}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:linear-gradient(130deg,#14271f,#315a43);color:white;padding:26px 18px 24px;border-radius:0 0 26px 26px}
+.wrap{max-width:980px;margin:auto;padding:0 15px}header .eyebrow{color:#d2e8a2;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}
+h1{font-size:clamp(28px,6vw,44px);line-height:1.05;margin:9px 0}header p{color:#e1e9e1;max-width:650px;margin:10px 0 0}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}.pill{background:#ffffff1c;border:1px solid #ffffff35;border-radius:30px;padding:6px 11px;font-size:12px}
+nav{position:sticky;top:0;z-index:5;background:#f5f3edee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;overflow:auto;gap:7px;padding:10px max(15px,calc((100vw - 950px)/2))}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:700;font-size:12px;padding:8px 12px;border-radius:20px;background:white;border:1px solid var(--line)}
+main{padding:20px 0 60px}.section{margin:25px 0}.section h2{font-size:23px;margin:0 0 5px}.sub{color:var(--muted);margin:0 0 14px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:15px;box-shadow:0 3px 12px #24372b08}
+.card h3{margin:0 0 5px;font-size:16px}.muted{color:var(--muted);font-size:13px}.tag{display:inline-block;background:#edf4df;color:#34542d;padding:3px 8px;border-radius:20px;font-size:11px;font-weight:800;margin:3px 4px 3px 0}
+.btn{display:inline-block;border:0;border-radius:10px;padding:10px 13px;background:var(--green);color:white;text-decoration:none;font-weight:750;font-size:13px;cursor:pointer;margin:7px 5px 0 0}.btn.alt{background:#eef2e9;color:var(--green)}.btn.orange{background:#fff0e3;color:#8a4a17}
+.map{background:#e8eadf;border:1px solid #d8ddcf;border-radius:18px;padding:12px;overflow:hidden}
+.map svg{width:100%;height:auto;display:block}.mapnote{font-size:11px;color:#657064;margin:7px 4px 0}
+.route{display:flex;gap:10px;align-items:flex-start;margin:10px 0}.num{flex:0 0 27px;height:27px;border-radius:50%;background:var(--green);color:white;text-align:center;padding-top:3px;font-weight:800}
+.stop{flex:1;border-bottom:1px solid var(--line);padding-bottom:10px}.stop:last-child{border:0}
+details{background:white;border:1px solid var(--line);border-radius:13px;padding:12px 14px;margin:9px 0}summary{font-weight:800;cursor:pointer}
+ul{padding-left:19px;margin:8px 0}li{margin:5px 0}.script{background:#f0f4e9;border-left:3px solid #71904c;padding:12px;border-radius:8px;margin:9px 0;font-size:13px}
+label{display:flex;gap:9px;align-items:flex-start;margin:9px 0;font-size:13px}input[type=checkbox]{accent-color:#315a43;width:17px;height:17px;flex:0 0 auto}
+input,select,textarea{width:100%;padding:11px;border:1px solid #d9ded4;border-radius:10px;background:#fff;font:inherit;margin:5px 0 10px}textarea{min-height:70px}
+.progress{height:7px;background:#e5e9df;border-radius:20px;overflow:hidden}.progress span{display:block;height:100%;background:#79a64b;width:0}
+table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:20px}
+@media(min-width:700px){.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Field guide · Jaipur, Rajasthan</div>
+<h1>THE SPICE<br>HUNT 🌶️</h1>
+<p>A practical sourcing mission: meet traders, compare quality and prices, collect genuine leads — then enjoy the Pink City.</p>
+<div class="pills"><span class="pill">📍 Jaipur</span><span class="pill">🤝 Supplier networking</span><span class="pill">🏰 City exploration</span><span class="pill">📱 Mobile-ready</span></div>
+</div></header>
+<nav>
+<a href="#route">Route map</a><a href="#markets">Markets</a><a href="#meet">Meeting playbook</a><a href="#tracker">Lead tracker</a><a href="#city">Sightseeing</a><a href="#food">Food</a>
+</nav>
+<div class="wrap" style="padding-top:12px">
+<div class="card" style="border-color:#d8c28b;background:#fff9e9">
+<b>📱 iPhone tip: for all features, open this page in Safari</b>
+<p class="muted" style="margin:5px 0">WhatsApp's built-in browser may restrict local-file storage, downloads or map links. In WhatsApp, tap <b>⋯</b> or the share icon and choose <b>Open in Safari</b>. If that option is missing, save the HTML to Files, then open it from the Files app and use Share → Safari.</p>
+</div></div>
+<main class="wrap">
+<section class="section" id="route">
+<h2>🗺️ Your rough route map</h2><p class="sub">A planning sketch, not a turn-by-turn or scale map. Tap a stop to open directions in Google Maps.</p>
+<div class="map">
+<svg viewBox="0 0 700 410" role="img" aria-label="Schematic Jaipur market and sightseeing route">
+<path d="M35 320 Q130 260 170 300 T300 240 T430 265 T660 170" fill="none" stroke="#c6cdb9" stroke-width="24" stroke-linecap="round"/>
+<path d="M80 70 Q190 120 250 90 T420 125 T620 60" fill="none" stroke="#d4d9ca" stroke-width="13" stroke-linecap="round"/>
+<path d="M110 360 L160 270 L270 220 L390 185 L510 135 L600 80" fill="none" stroke="#a5b39a" stroke-width="3" stroke-dasharray="7 7"/>
+<g font-family="Arial" font-size="13" font-weight="bold" fill="#24372b">
+<circle cx="145" cy="280" r="17" fill="#315a43"/><text x="145" y="285" text-anchor="middle" fill="white">1</text><text x="170" y="275">Kukarkheda Mandi</text>
+<circle cx="270" cy="220" r="17" fill="#315a43"/><text x="270" y="225" text-anchor="middle" fill="white">2</text><text x="292" y="215">Surajpole / Anaj Mandi</text>
+<circle cx="390" cy="185" r="17" fill="#315a43"/><text x="390" y="190" text-anchor="middle" fill="white">3</text><text x="412" y="180">Chandpole</text>
+<circle cx="510" cy="135" r="17" fill="#315a43"/><text x="510" y="140" text-anchor="middle" fill="white">4</text><text x="530" y="130">Johari / Tripolia</text>
+<circle cx="600" cy="80" r="17" fill="#b76c32"/><text x="600" y="85" text-anchor="middle" fill="white">5</text><text x="578" y="48" text-anchor="middle">Albert Hall</text>
+<circle cx="85" cy="80" r="17" fill="#b76c32"/><text x="85" y="85" text-anchor="middle" fill="white">6</text><text x="108" y="75">Amber Fort area</text>
+</g>
+<text x="25" y="395" font-size="11" fill="#64705f">North / outskirts ↑ · Old city and central Jaipur →</text>
+</svg>
+<div class="mapnote">Market areas are approximate relative placements. Actual driving order depends on your hostel, traffic and supplier appointments.</div>
+</div>
+<div class="grid" style="margin-top:12px">
+<div class="card"><b>Business route</b><p class="muted">Kukarkheda Mandi → Surajpole Anaj Mandi → Chandpole → old-city bazaar leads.</p><a class="btn" target="_self" href="https://www.google.com/maps/dir/?api=1&origin=Rajdhani+Krishi+Upaj+Mandi+Jaipur&destination=Chandpole+Bazaar+Jaipur&waypoints=Surajpole+Anaj+Mandi+Jaipur">Open market route ↗</a></div>
+<div class="card"><b>Tourist route</b><p class="muted">Amber Fort → Panna Meena Kund → Jal Mahal → Albert Hall Museum.</p><a class="btn" target="_self" href="https://www.google.com/maps/dir/?api=1&origin=Amber+Fort+Jaipur&destination=Albert+Hall+Museum+Jaipur&waypoints=Panna+Meena+Ka+Kund+Jaipur%7CJal+Mahal+Jaipur">Open sightseeing route ↗</a></div>
+</div>
+</section>
+
+<section class="section" id="markets"><h2>🌶️ Spice market targets</h2><p class="sub">Prioritise mandi traders and commission agents. Confirm location, opening hours and appointment before travelling.</p>
+<div class="grid">
+<div class="card"><span class="tag">Priority 1 · Wholesale</span><h3>Rajdhani Krishi Upaj Mandi, Kukarkheda</h3><p class="muted">Start here for agricultural commodity traders, bulk spice sellers and commission agents.</p><b>Ask for:</b><ul><li>Whole spices: cumin, coriander, fennel, fenugreek, chilli</li><li>Turmeric, black pepper and cardamom availability</li><li>Daily mandi rate, grades and bulk lot sizes</li><li>Trader who can supply regularly, not just spot stock</li></ul><a class="btn" target="_self" href="https://www.google.com/maps/search/?api=1&query=Rajdhani+Krishi+Upaj+Mandi+Kukarkheda+Jaipur">Find mandi ↗</a></div>
+<div class="card"><span class="tag">Priority 2 · Wholesale</span><h3>Surajpole Anaj Mandi</h3><p class="muted">Explore grain and agricultural commodity dealers; ask specifically for spice commission agents.</p><b>Ask for:</b><ul><li>Who supplies bulk cumin, coriander and chilli?</li><li>Can they arrange stock from other Rajasthan mandis?</li><li>Can they consolidate different spices into one dispatch?</li></ul><a class="btn" target="_self" href="https://www.google.com/maps/search/?api=1&query=Surajpole+Anaj+Mandi+Jaipur">Find market ↗</a></div>
+<div class="card"><span class="tag">Priority 3 · Trading leads</span><h3>Chandpole / Topkhane ka Rasta</h3><p class="muted">Visit spice mills, masala shops and traders. Useful for supplier discovery and product-quality comparisons.</p><b>Ask for:</b><ul><li>Whole spice vs powder supply</li><li>Grinding, cleaning and packing capability</li><li>Private label or export packing options</li></ul><a class="btn" target="_self" href="https://www.google.com/maps/search/?api=1&query=Spice+wholesalers+Chandpole+Jaipur">Find spice traders ↗</a></div>
+<div class="card"><span class="tag">Secondary markets</span><h3>Johari, Tripolia & Purohit Ji Ka Katla</h3><p class="muted">Explore these for Jaipur's wider trading ecosystem, but don't let them take time away from wholesale spice sourcing.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Purohit+Ji+Ka+Katla+Jaipur">Find Purohit Ji Ka Katla ↗</a></div>
+</div>
+<div class="card" style="margin-top:12px"><h3>Supplier leads mentioned in your earlier shortlist</h3><p class="muted">Treat these as unverified leads. Confirm the business is active, exact address and contact number before visiting; no availability or supplier status is guaranteed.</p>
+<table><tr><th>Lead</th><th>Area / clue</th><th>Purpose to verify</th></tr>
+<tr><td>Adinath Trading Co.</td><td>E-38, Kukarkheda mandi (previously listed)</td><td>Bulk trading / import-export capability</td></tr>
+<tr><td>Ram Dayal Shyam Sunder Goyal</td><td>E-37, Kukarkheda mandi (previously listed)</td><td>Spice wholesale</td></tr>
+<tr><td>Greenify Dry Fruits & Spices</td><td>F-09, Kukarkheda mandi (previously listed)</td><td>Spices and dry fruits</td></tr>
+<tr><td>SGE Spices & Nuts</td><td>Gangori Bazaar (previously listed)</td><td>Export supply / sorting / testing</td></tr>
+<tr><td>Taurus Spice Mills</td><td>Topkhane ka Rasta, Chandpole (previously listed)</td><td>Spice milling and supply</td></tr>
+<tr><td>Janta Masala Store</td><td>Kishanpole Bazaar (previously listed)</td><td>Masala range / retail benchmark</td></tr></table>
+</div>
+</section>
+
+<section class="section" id="meet"><h2>🤝 The supplier meeting playbook</h2><p class="sub">Your goal isn't just to collect cards. Find a supplier who can meet your quality, price, quantity and dispatch needs.</p>
+<div class="two">
+<div class="card"><h3>1. Start the conversation</h3><div class="script">“Namaste ji. I am exploring spice sourcing and trading opportunities. I am looking for reliable suppliers for regular purchases and potentially export markets. May I understand what products you specialise in?”</div><button class="btn alt" onclick="copyText('Namaste ji. I am exploring spice sourcing and trading opportunities. I am looking for reliable suppliers for regular purchases and potentially export markets. May I understand what products you specialise in?')">Copy opening line</button></div>
+<div class="card"><h3>2. Qualify the supplier</h3><div class="script">“Which spices do you supply directly? What are your usual grades, minimum order quantity and current wholesale rates? Can you share a sample and recent quality documents?”</div><button class="btn alt" onclick="copyText('Which spices do you supply directly? What are your usual grades, minimum order quantity and current wholesale rates? Can you share a sample and recent quality documents?')">Copy questions</button></div>
+</div>
+<details open><summary>Ask these 12 questions — in this order</summary>
+<ol>
+<li><b>Products:</b> Which spices do you specialise in? Whole, crushed or powder?</li>
+<li><b>Origin:</b> Which state, mandi or farm does the stock come from?</li>
+<li><b>Grade:</b> What grade/specification do you sell? How is it classified?</li>
+<li><b>Price:</b> What is today's price per kg, and how long is the quote valid?</li>
+<li><b>MOQ:</b> What is the minimum quantity per product?</li>
+<li><b>Volume:</b> What price can you offer at 100 kg, 500 kg and 1 tonne?</li>
+<li><b>Quality:</b> Can I inspect the lot and take a representative sample?</li>
+<li><b>Testing:</b> Do you have recent lab reports for moisture, adulterants, pesticide residues and microbiology, as relevant?</li>
+<li><b>Compliance:</b> Can you provide GST invoice, FSSAI details and traceability documents? For export, what documentation can you support?</li>
+<li><b>Packing:</b> What bag sizes, inner liners, food-grade packaging and private-label options are available?</li>
+<li><b>Payment:</b> Advance, part advance or credit? What are the terms for a first order?</li>
+<li><b>Dispatch:</b> Can you arrange transport to Kerala / Delhi / port? Who bears loading, freight and transit risk?</li>
+</ol></details>
+<details><summary>3. How to move the discussion towards a first order</summary>
+<div class="script">“I don't want to commit to a large quantity without checking consistency. Can we start with samples or a small trial lot? If quality and documentation match, I would like to discuss repeat monthly orders.”</div>
+<div class="script">“Please quote your best rate for a trial quantity and separately for 500 kg and 1 tonne. Include packing, GST, loading and transport as separate line items.”</div>
+<button class="btn alt" onclick="copyText('I would like to start with samples or a small trial lot. If quality and documentation match, we can discuss repeat monthly orders. Please quote trial, 500 kg and 1 tonne rates, with packing, GST, loading and transport separately.')">Copy trial-order close</button>
+</details>
+<details><summary>4. Negotiation hints — stay professional</summary>
+<ul><li>Never reveal your maximum budget first. Ask their price and quantity slabs.</li><li>Compare the same grade, origin, crop year, moisture and packaging before comparing prices.</li><li>Ask for a written quotation with validity, GST, freight and payment terms.</li><li>Do not promise a large order just to obtain a lower quote.</li><li>Use a sample and independent testing before paying for a commercial lot.</li><li>Ask whether the quoted rate is ex-warehouse, delivered or mandi-gate.</li></ul>
+</details>
+<details><summary>5. Red flags — pause before paying</summary>
+<ul><li>Supplier refuses inspection, sample or a proper invoice.</li><li>Unusually low price with no clear grade or origin.</li><li>Bank account name does not match the invoicing business without a clear explanation.</li><li>No batch/lot traceability or no willingness to document quality claims.</li><li>Pressure to pay full advance immediately.</li></ul>
+</details>
+</section>
+
+<section class="section" id="tracker"><h2>📒 Smart lead tracker</h2><p class="sub">Add each trader during your visit. Your entries stay in this browser on this device.</p>
+<div class="card">
+<div class="grid">
+<div><label for="name">Trader / company name</label><input id="name" placeholder="e.g. ABC Spices"></div>
+<div><label for="person">Contact person + phone</label><input id="person" placeholder="Name / phone / WhatsApp"></div>
+<div><label for="area">Market / location</label><input id="area" placeholder="Kukarkheda, Chandpole…"></div>
+<div><label for="products">Products + origin</label><input id="products" placeholder="Cumin, coriander…"></div>
+<div><label for="price">Indicative price / kg</label><input id="price" placeholder="₹ / kg + grade"></div>
+<div><label for="moq">MOQ</label><input id="moq" placeholder="e.g. 100 kg"></div>
+<div><label for="docs">Documents / quality</label><input id="docs" placeholder="FSSAI, GST, lab report…"></div>
+<div><label for="next">Next action</label><select id="next"><option>Send WhatsApp follow-up</option><option>Request sample</option><option>Request quotation</option><option>Visit warehouse</option><option>Quality test</option><option>Not suitable</option></select></div>
+</div>
+<label for="notes">Meeting notes</label><textarea id="notes" placeholder="Quality, payment terms, delivery, impression…"></textarea>
+<button class="btn" onclick="addLead()">＋ Save supplier lead</button><button class="btn alt" onclick="exportCSV()">Export CSV</button>
+</div>
+<div class="card" style="margin-top:12px"><div style="display:flex;justify-content:space-between;align-items:center"><b>Saved leads</b><span class="muted" id="leadCount">0 leads</span></div><div id="leadList" class="muted" style="margin-top:10px">No leads saved yet. Add your first trader above.</div></div>
+</section>
+
+<section class="section" id="city"><h2>🏰 Jaipur sightseeing shortlist</h2><p class="sub">Fit these around your supplier meetings and check current entry hours before setting out.</p>
+<div class="grid">
+<div class="card"><h3>Amber Fort</h3><p class="muted">Palaces, courtyards, mirror work and hill views. Allow 2–3 hours.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Amber+Fort+Jaipur">Directions ↗</a></div>
+<div class="card"><h3>Panna Meena ka Kund</h3><p class="muted">Geometric stepwell and a quick photo stop near Amber.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Panna+Meena+ka+Kund+Jaipur">Directions ↗</a></div>
+<div class="card"><h3>Jal Mahal</h3><p class="muted">Lakeside palace view; normally admired from the promenade.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Jal+Mahal+Jaipur">Directions ↗</a></div>
+<div class="card"><h3>Albert Hall Museum</h3><p class="muted">Iconic architecture and museum collections.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Albert+Hall+Museum+Jaipur">Directions ↗</a></div>
+<div class="card"><h3>Nahargarh Fort</h3><p class="muted">Wide city views. Check visitor access and closing time.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Nahargarh+Fort+Jaipur">Directions ↗</a></div>
+<div class="card"><h3>Hawa Mahal</h3><p class="muted">Pink City's famous façade. Combine with the old-city bazaar walk.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Hawa+Mahal+Jaipur">Directions ↗</a></div>
+</div>
+</section>
+<section class="section" id="food"><h2>🍛 Eat Jaipur</h2><div class="grid">
+<div class="card"><h3>Laal Maas</h3><p class="muted">Try at Spice Court or another well-reviewed Rajasthani restaurant. Ask about spice level.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Laal+Maas+restaurant+Jaipur">Find restaurants ↗</a></div>
+<div class="card"><h3>Pyaz Kachori</h3><p class="muted">A Jaipur classic. Try freshly fried, ideally at a busy local shop.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=best+pyaz+kachori+Jaipur">Find shops ↗</a></div>
+<div class="card"><h3>Dal Baati Churma</h3><p class="muted">Traditional Rajasthani meal — hearty and worth trying.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Dal+Baati+Churma+Jaipur">Find restaurants ↗</a></div>
+<div class="card"><h3>Ghewar & lassi</h3><p class="muted">Sweet stop in the old city. Ask for fresh stock.</p><a class="btn alt" target="_self" href="https://www.google.com/maps/search/?api=1&query=Ghewar+Jaipur+Johari+Bazaar">Find sweets ↗</a></div>
+</div></section>
+<section class="section"><h2>✅ Before you leave the market</h2><div class="card">
+<div class="progress"><span id="bar"></span></div><p class="muted" id="checkProgress">0 of 8 completed</p>
+<div id="checks">
+<label><input type="checkbox" class="tick">Collected at least 5 relevant trader contacts</label>
+<label><input type="checkbox" class="tick">Compared 3 written quotations on equivalent grades</label>
+<label><input type="checkbox" class="tick">Recorded MOQ and volume price slabs</label>
+<label><input type="checkbox" class="tick">Collected samples with supplier and lot labels</label>
+<label><input type="checkbox" class="tick">Asked for GST invoice and FSSAI details</label>
+<label><input type="checkbox" class="tick">Asked for recent relevant lab test reports</label>
+<label><input type="checkbox" class="tick">Compared packing, loading and freight separately</label>
+<label><input type="checkbox" class="tick">Set a follow-up date with the best leads</label>
+</div></div></section>
+<div class="card"><b>Field rule</b><p class="muted">A good supplier is not simply the cheapest. Look for repeatable quality, transparent documents, fair terms and dependable dispatch. Treat every first order as a trial until the supplier is proven.</p></div>
+</main>
+<footer>Jaipur Spice Hunt · Personal field planner · Verify supplier details, prices, hours and route conditions before acting.</footer>
+<script>
+const $=id=>document.getElementById(id);
+function copyText(t){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>alert('Copied!')).catch(()=>prompt('Copy this text:',t))}else prompt('Copy this text:',t)}
+let leads=JSON.parse(localStorage.getItem('jaipurSpiceLeads')||'[]');
+function render(){ $('leadCount').textContent=leads.length+' lead'+(leads.length===1?'':'s'); $('leadList').innerHTML=leads.length?leads.map((l,i)=>`<details><summary>${esc(l.name||'Unnamed trader')} · ${esc(l.area||'Location not added')}</summary><p class="muted">${esc(l.person)} | ${esc(l.products)} | ${esc(l.price)} | MOQ: ${esc(l.moq)}</p><p>${esc(l.docs)}</p><p>${esc(l.notes)}</p><b>Next:</b> ${esc(l.next)} <button class="btn orange" onclick="removeLead(${i})">Delete</button></details>`).join(''):'No leads saved yet. Add your first trader above.'}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addLead(){let l={};['name','person','area','products','price','moq','docs','next','notes'].forEach(k=>l[k]=$(k).value.trim());if(!l.name&&!l.person){alert('Add at least a trader name or contact.');return}leads.unshift(l);localStorage.setItem('jaipurSpiceLeads',JSON.stringify(leads));['name','person','area','products','price','moq','docs','notes'].forEach(k=>$(k).value='');render()}
+function removeLead(i){if(confirm('Delete this lead?')){leads.splice(i,1);localStorage.setItem('jaipurSpiceLeads',JSON.stringify(leads));render()}}
+function exportCSV(){if(!leads.length){alert('No leads to export yet.');return}let keys=['name','person','area','products','price','moq','docs','next','notes'];let csv=[keys.join(','),...leads.map(l=>keys.map(k=>'"'+String(l[k]||'').replace(/"/g,'""')+'"').join(','))].join('\r\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='jaipur-spice-leads.csv';a.click();URL.revokeObjectURL(a.href)}
+function progress(){let c=[...document.querySelectorAll('.tick')],n=c.filter(x=>x.checked).length;$('bar').style.width=(n/c.length*100)+'%';$('checkProgress').textContent=n+' of '+c.length+' completed'}
+document.querySelectorAll('.tick').forEach(x=>x.addEventListener('change',progress));render();progress();
+</script>
+</body></html>
